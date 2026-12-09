@@ -1,6 +1,6 @@
 package interview_practise;
 
-public class DuplicateString {
+public class RevString {
 
 	public static void main(String[] args) {
 		
