@@ -10,6 +10,7 @@ public class StringSortDemo {
 		Arrays.sort(ch);
 		String sorted= new String(ch);
 		System.out.println(sorted);
+		System.out.println(s);
 		
 	}
 

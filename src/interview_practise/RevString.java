@@ -4,7 +4,11 @@ public class RevString {
 
 	public static void main(String[] args) {
 		
-		String s="aslsa";
+		String s="aslam";
+		String p= s.concat("shaik");
+		System.out.println("name: " +s);
+		System.out.println("name: " +p);
+		System.out.println(p.substring(0,6));
 		String rev="";
         char[] ch=s.toCharArray();
         for(char c:ch) {
